@@ -10,7 +10,7 @@ const app = express();
 const port = process.env.PORT || 8000;
 connectDB();
 
-const allowedOrgins = ["http://localhost:5173"];
+const allowedOrgins = ["http://localhost:5173" , "https://mern-auth-system-m5qtws6h9-gautammehtos-projects.vercel.app" , "https://mern-auth-system-puce.vercel.app"];
 //Middleware
 app.use(cors({ origin: allowedOrgins, credentials: true }));
 app.use(express.json());
