@@ -27,12 +27,14 @@ const Header = () => {
         Let's start with a quick product tour and we will have you up and
         running in no time!
       </p>
-      <Link
-        to={"/login"}
-        className="flex gap-2 items-center border border-gray-500 rounded-full px-6 py-1 text-gray-800 hover:bg-gray-200 transition-all duration-300 text-xl"
-      >
-        Get Started
-      </Link>
+      {!userData?.name && (
+        <Link
+          to={"/login"}
+          className="flex gap-2 items-center border border-gray-500 rounded-full px-6 py-1 text-gray-800 hover:bg-gray-200 transition-all duration-300 text-xl"
+        >
+          Get Started
+        </Link>
+      )}
     </div>
   );
 };
